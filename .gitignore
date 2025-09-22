@@ -1,0 +1,16 @@
+.env
+*.jpeg
+*.jpg
+*.png
+*.gif
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.log
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.JPG
